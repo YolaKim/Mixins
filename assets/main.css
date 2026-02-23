@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #fff1f2, #ffe4e6);
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #ec4899, #f97316);
+  color: white;
+  text-align: center;
+}
+header h1 {
+  font-size: 42px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 2px;
+}
+header p {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #334155;
+  color: #ffe4e6;
+  font-style: italic;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  padding: 60px;
+}
+
+.product-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+  transition: 0.3s;
+  text-align: center;
+}
+.product-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(236, 72, 153, 0.2);
+}
+.product-card h3 {
+  font-size: 22px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+.product-card p {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #334155;
+}
+.product-card button {
+  background: linear-gradient(135deg, #ec4899, #f97316);
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-top: 15px;
+}
+.product-card button:hover {
+  transform: scale(1.07);
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  background: #0f172a;
+  color: white;
+}/*# sourceMappingURL=main.css.map */

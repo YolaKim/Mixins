@@ -1,0 +1,32 @@
+@mixin heading-style($size, $color: $primary-color) {
+  font-size: $size;
+  font-family: $heading-font;
+  font-weight: 700;
+  color: $color;
+  margin-bottom: 10px;
+}
+@mixin body-text($size: $body-size, $color: $text-color) {
+  font-size: $size;
+  font-family: $body-font;
+  color: $color;
+  line-height: 1.6;
+}
+@mixin card-style {
+  background: $card-bg;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+@mixin button-style {
+  background: $secondary-color;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
